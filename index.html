@@ -13,10 +13,42 @@
         <h1>Shop App</h1>
     </header>
 
+    <div id="product-modal" class="modal">
+
+        <div class="modal-content">
+
+             <button id="close-modal" class="close-btn">
+             & times;
+             </button>
+
+             <div id="modal-body"></div>
+
+        </div>
+
+    </div>
+
     <main>
         <section>
-            <h2>Our Products</h2>
-            <p>Welcome to our online store!</p>
+             <h2>Our Products</h2>
+             <input
+                   type="text"
+                   id="search-input"
+                     placeholder="Search products..."
+             >
+             <select id="category-filter">
+                 <option value="all">All Categories</option>
+             </select>        
+              
+             <select id="sort-filter">
+                 <option value="default">Default Sorting</option>
+                 <option value="price-low">Price: Low to High</option>
+                 <option value="price-high">Price: High to Low</option>
+                 <option value="rating">Highest Rated</option>
+             </select> 
+
+             <p>Welcome to our online store!</p>
+
+             <div id="products-container"></div>
         </section>
     </main>
 
