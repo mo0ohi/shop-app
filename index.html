@@ -10,15 +10,19 @@
 <body>
 
     <header>
-        <h1>Shop App</h1>
-    </header>
+         <h1>Shop App</h1>
+
+         <button id="cart-toggle">
+             🛒 Cart (<span id="header-cart-count">0</span>)
+         </button>
+     </header>
 
     <div id="product-modal" class="modal">
 
         <div class="modal-content">
 
              <button id="close-modal" class="close-btn">
-             & times;
+              &times;
              </button>
 
              <div id="modal-body"></div>
@@ -27,30 +31,60 @@
 
     </div>
 
-    <main>
-        <section>
-             <h2>Our Products</h2>
-             <input
-                   type="text"
-                   id="search-input"
-                     placeholder="Search products..."
-             >
-             <select id="category-filter">
-                 <option value="all">All Categories</option>
-             </select>        
-              
-             <select id="sort-filter">
-                 <option value="default">Default Sorting</option>
-                 <option value="price-low">Price: Low to High</option>
-                 <option value="price-high">Price: High to Low</option>
-                 <option value="rating">Highest Rated</option>
-             </select> 
+    
+<main>
+    <div class="shop-layout">
 
-             <p>Welcome to our online store!</p>
+        <!-- Products Section -->
+        <section class="products-section">
 
-             <div id="products-container"></div>
+            <h2>Our Products</h2>
+
+            <p>Welcome to our online store!</p>
+
+            <div class="shop-filters">
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search products..."
+                >
+
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                </select>
+
+                <select id="sort-filter">
+                    <option value="default">Default Sorting</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+
+            </div>
+
+            <p id="loading-message">Loading products...</p>
+
+            <div id="products-container"></div>
+
         </section>
-    </main>
+
+        <!-- Shopping Cart Sidebar -->
+        <aside class="cart-sidebar">
+
+            <h2>Shopping Cart</h2>
+
+            <div id="cart-count">Cart: 0</div>
+
+            <div id="cart-items"></div>
+
+            <div id="cart-total">Total: $0</div>
+
+        </aside>
+
+    </div>
+</main>
+
 
     <footer>
         <p>Shop App - 2026</p>
