@@ -1,0 +1,145 @@
+/* Shopping Cart */
+
+.cart-sidebar {
+    display: none;
+    background: #fff;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eee;
+    position: sticky;
+    top: 20px;
+}
+
+.shop-layout.cart-open {
+    grid-template-columns: minmax(0, 1fr) 320px;
+}
+
+.shop-layout.cart-open .cart-sidebar {
+    display: block;
+}
+
+/* Cart Heading */
+
+.cart-sidebar h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Cart Count */
+
+.cart-sidebar #cart-count {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Cart Items */
+
+.cart-sidebar #cart-items {
+    padding: 10px 0;
+    margin: 10px 0;
+    box-shadow: none;
+}
+
+.cart-sidebar #cart-items h3 {
+    display: none;
+}
+
+/* Cart Item */
+
+.cart-sidebar .cart-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border: none;
+    border-bottom: 1px solid #eee;
+    border-radius: 0;
+}
+
+.cart-product-image {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.cart-product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cart-product-info h4 {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.cart-product-info p {
+    color: #555;
+    font-size: 13px;
+}
+
+/* Quantity Controls */
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.quantity-controls button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    background: #222;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quantity-controls button:hover {
+    background: #444;
+}
+
+.quantity-controls span {
+    min-width: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Remove Button */
+
+.remove-from-cart-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.remove-from-cart-btn:hover {
+    background: #b02a37;
+}
+
+/* Cart Total */
+
+.cart-sidebar #cart-total {
+    background: #f3f8f4;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 15px;
+    color: #198754;
+    font-size: 20px;
+    font-weight: bold;
+}

@@ -1,0 +1,61 @@
+/* Product Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+/* Modal Content */
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+/* Close Button */
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Modal Product Image */
+
+#modal-body img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Modal Title */
+
+#modal-body h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Modal Description */
+
+#modal-body p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}

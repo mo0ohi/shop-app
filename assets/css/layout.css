@@ -1,0 +1,34 @@
+/* Main Shop Layout */
+
+.shop-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 0 25px;
+    align-items: start;
+}
+
+/* Products Section */
+
+.products-section {
+    min-width: 0;
+}
+
+/* Shop Filters */
+
+.shop-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.shop-filters input,
+.shop-filters select {
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}

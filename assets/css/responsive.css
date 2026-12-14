@@ -1,0 +1,38 @@
+/* Tablet and Small Screens */
+
+@media (max-width: 900px) {
+
+    .shop-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-layout.cart-open {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-sidebar {
+        position: static;
+        order: -1;
+    }
+
+}
+
+/* Mobile Screens */
+
+@media (max-width: 500px) {
+
+    .shop-layout {
+        padding: 0 12px;
+        gap: 20px;
+    }
+
+    .shop-filters {
+        flex-direction: column;
+    }
+
+    .shop-filters input,
+    .shop-filters select {
+        width: 100%;
+    }
+
+}
